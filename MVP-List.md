@@ -13,4 +13,4 @@
 **4. Blog/Personal Dashboard (1 day)**
   * Logged in users can see list of their own posts
 
-**4. Production README (.5 days)**
+**5. Production README (.5 days)**
