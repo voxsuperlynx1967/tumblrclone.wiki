@@ -33,7 +33,7 @@
 
 * id
 
-* postID
+* postId
 
 * title
 
