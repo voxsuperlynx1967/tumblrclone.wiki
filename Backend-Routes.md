@@ -5,5 +5,7 @@
 # API Endpoints
 
 **users**
+
 **session**
+
 **posts**
