@@ -6,7 +6,7 @@ The components are organized as follows:
 
   * BrowserRouter
 
-    *Pages
+    * Pages
 
 Within Pages live the following components:
 
