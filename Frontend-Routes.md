@@ -18,7 +18,7 @@ Within Pages live the following components:
 
       * YumblrLogo
 
-        *ThemeProvider
+        * ThemeProvider
 
           * LoginForm
 
