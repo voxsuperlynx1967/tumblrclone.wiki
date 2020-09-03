@@ -23,7 +23,7 @@
 
 * postId
 
-* source
+* imageUrl
 
 * caption
  
