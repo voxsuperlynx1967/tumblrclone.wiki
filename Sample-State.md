@@ -1,5 +1,6 @@
 
 {
+
   entities: {
 
     posts: {
@@ -54,4 +55,5 @@
   },
 
   session: { currentUserId: 1 }
+
 }
