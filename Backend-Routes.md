@@ -30,3 +30,16 @@
 
   * DELETE /api/posts/:id - remove a post
 
+
+**images (as in an image entity belonging to a post)
+
+  * POST /api/images - creates an image
+  * DELETE /api/images/:id - remove an image
+  * GET /api/images/:id - returns a specific image
+
+**texts (as in a text entity belonging to a post)
+
+  * POST /api/texts - creates a text
+  * DELETE /api/texts/:id - remove a text
+  * GET /api/texts/:id - returns a specific text
+
