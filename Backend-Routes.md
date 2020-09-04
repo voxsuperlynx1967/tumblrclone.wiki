@@ -31,15 +31,25 @@
   * DELETE /api/posts/:id - remove a post
 
 
-** images (as in an image entity belonging to a post)
+**blogs**
 
-  * POST /api/images - creates an image
-  * DELETE /api/images/:id - remove an image
-  * GET /api/images/:id - returns a specific image
+  * POST /api/blog - creates a blog
 
-** texts (as in a text entity belonging to a post)
+  * DELETE /api/images/:id - remove a blog
 
-  * POST /api/texts - creates a text
-  * DELETE /api/texts/:id - remove a text
-  * GET /api/texts/:id - returns a specific text
+  * GET /api/images/:id - returns a specific blog
+
+**tags**
+
+  * POST /api/tag - creates a tag
+
+  * GET /api/tag/:id - returns a specific text
+
+**tags_posts
+
+  ** POST /api/tag_post - creates a post tag association
+
+  ** GET /api/tag_post - returns a post tag association
+
+  ** DELETE /api/tag_post - returns a post tag association
 
