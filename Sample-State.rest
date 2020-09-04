@@ -1,7 +1,4 @@
-
-{
-
-  entities: {
+entities: {
 
     posts: {
 
@@ -12,22 +9,55 @@
         postType: "image",
 
         userId: 1
+         
+        blogId: 1
+        
+        title: null
+
+        text: null
+       
+        mediaLink: "www.hamburgers.com/theworldsbesthamburger"
+        
+        caption: "This is my favorite hamburger ever"
 
       },
 
     },
 
-    images: {
+    tags: {
+   
+      1: {
+
+         id: 1
+         
+         title: "hamburger"
+       
+      },
+
+    },
+
+    tag_post: {
+
+      1: {
+         
+         id: 5
+
+         postId: 1
+
+         tagId: 1
+      }
+
+    },
+
+    blog {
 
       1: {
 
          id: 1,
 
-         postId: 1
+         title: "guyshamburgers"
 
-         imageUrl: www.hamburgers.com/theworldsbesthamburger
-
-         caption: "This is my favorite hamburger ever"
+         userID: 1  
 
       },
 
@@ -47,13 +77,10 @@
 
     },
 
+
+
   },
 
-  ui: {
-
-    loading: true/false
-  },
 
   session: { currentUserId: 1 }
 
-}
